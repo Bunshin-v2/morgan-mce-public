@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/app/providers';
 import {
   Plus, Trash2, Edit3, CheckCircle2, Circle, Search,
   LayoutList, LayoutGrid, ChevronDown, X,

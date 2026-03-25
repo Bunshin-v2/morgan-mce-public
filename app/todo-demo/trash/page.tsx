@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/app/providers';
 import { RotateCcw, Trash2, AlertTriangle, X } from 'lucide-react';
 
 interface Task {

@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/app/providers';
 import { User, Shield, Settings2, Activity, Save, ChevronDown, X } from 'lucide-react';
 
 // ── Types ──────────────────────────────────────────────────

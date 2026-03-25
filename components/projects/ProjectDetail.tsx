@@ -1,6 +1,6 @@
 import React, { useState, useEffect, useCallback } from 'react';
 import { ArrowLeft, X, Share2, CheckCircle2, Calendar, DollarSign, Edit2, Check, Activity, Clock, ShieldAlert, Building2, MapPin, Receipt, TrendingUp, AlertTriangle, Users, FileText } from 'lucide-react';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/app/providers';
 import { Watermark } from '../Watermark';
 import { useSupabase } from '../../hooks/useSupabase';
 import { GlassPanel } from '../ui/GlassPanel';

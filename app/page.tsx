@@ -14,7 +14,7 @@ import {
 } from 'lucide-react'
 import { StyleProvider } from '@/lib/StyleSystem'
 import { type AutomationRule } from '@/lib/imperial/automation'
-import { useUser } from '@clerk/nextjs'
+import { useAppUser } from './providers'
 // mock-extended imports removed — all 7 entities now use live API
 // backbone mock imports removed — data comes from API only
 import { ProjectForm } from '@/components/forms/ProjectForm'
@@ -232,7 +232,7 @@ const TimeOffView = dynamic(() => import('@/components/views/TimeOffView'), { ss
 // MAIN APP
 // ═══════════════════════════════════════════════════════════════════════════
 function VeroPMDashboard() {
-  const { user } = useUser()
+  const { user } = useAppUser()
   const clerkUserName = user ? [user.firstName, user.lastName].filter(Boolean).join(' ') || 'MCE User' : undefined
   const clerkUserRole = (user?.publicMetadata?.role as string) ?? undefined
   const [mounted, setMounted] = useState(false)

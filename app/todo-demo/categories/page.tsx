@@ -1,7 +1,7 @@
 'use client';
 
 import { useState, useEffect, useCallback } from 'react';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/app/providers';
 import { Plus, Edit3, Trash2, X } from 'lucide-react';
 
 interface Category {

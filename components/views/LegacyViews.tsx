@@ -9,7 +9,7 @@ import {
   Shield, Flag, Target, TrendingUp, DollarSign, MapPin, Download,
   ThermometerSun, UserCheck, Flame, Eye, Filter
 } from 'lucide-react'
-import { useUser } from '@clerk/nextjs'
+import { useUser } from '@/app/providers'
 import { type AutomationRule } from '@/lib/imperial/automation'
 import type { SectionId, WorkflowStatus, WorkflowFormData, MorganProject, MorganTender } from './types'
 

@@ -1,7 +1,7 @@
 
 import React, { useState, useEffect } from 'react';
 import { ArrowLeft, Wand2, Loader2, Lock, CheckCircle2, Layers, FileText, Sparkles, Brain } from 'lucide-react';
-import { useUser } from '@clerk/nextjs';
+import { useUser } from '@/app/providers';
 import { Watermark } from '../Watermark';
 import { TenderIntakeWizard } from './TenderIntakeWizard';
 import { TenderChecklistTracker } from './TenderChecklistTracker';
