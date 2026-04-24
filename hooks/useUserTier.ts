@@ -105,6 +105,11 @@ export function useUserTier() {
           if (data.email === '3ali.mohammadi@gmail.com') {
             data.tier = 'L3';
           }
+          // COLLABORATOR OVERRIDE — replace with actual email
+          // if (data.email === 'COLLABORATOR_EMAIL@example.com') {
+          //   data.tier = 'L4';
+          //   data.role = 'super_admin';
+          // }
           setProfile(data);
           setTier(data.tier);
         }
@@ -141,7 +146,8 @@ export function useUserTier() {
   };
 
   const userEmail = clerkUser?.primaryEmailAddress?.emailAddress;
-  const isL4 = tier === 'L4' || userEmail === 'mkhalil024@gmail.com';
+  // Add collaborator email to the L4 check below once known (replace COLLABORATOR_EMAIL@example.com)
+  const isL4 = tier === 'L4' || userEmail === 'mkhalil024@gmail.com'; // || userEmail === 'COLLABORATOR_EMAIL@example.com'
   const isL3 = tier === 'L3' || userEmail === '3ali.mohammadi@gmail.com' || isL4;
 
   return {

@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "tenants": {
+    "public:default": {
+      "projects": [],
+      "tenders": [],
+      "workflows": [],
+      "automations": [],
+      "automationExecutionHistory": []
+    },
+    "local-dev-user:local-dev": {
+      "projects": [],
+      "tenders": [],
+      "workflows": [],
+      "automations": [],
+      "automationExecutionHistory": []
+    }
+  }
+}
